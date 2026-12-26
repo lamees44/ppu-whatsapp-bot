@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Privacy policy for the independent PPU Bot student demonstration.">
+<title>سياسة الخصوصية | PPU Bot</title>
+<style>
+:root{color-scheme:light;--green:#126b58;--ink:#15352f;--muted:#526b65;--bg:#eef5f2;--line:#d8e7e1}*{box-sizing:border-box}body{margin:0;background:var(--bg);font:16px/1.85 system-ui,Tahoma,Arial,sans-serif;color:var(--ink)}header{padding:28px 20px;background:#153f36;color:white}header>div,main,footer{max-width:850px;margin:auto}header a{color:#e1f7e9}h1{font-size:clamp(26px,5vw,40px);margin:8px 0 0;line-height:1.35}header p{margin:6px 0;color:#d1e8dc}main{padding:24px 18px 0}.paper{background:white;padding:clamp(20px,4vw,40px);border:1px solid var(--line);border-radius:18px;margin-bottom:20px}h2{font-size:21px;margin:24px 0 7px}h2:first-child{margin-top:0}p{margin:8px 0}ul{padding-inline-start:24px}a{color:var(--green);overflow-wrap:anywhere;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:16px;padding:12px 0}nav a{color:var(--green)}.muted{color:var(--muted);font-size:14px}.note{border-inline-start:4px solid var(--green);padding:9px 15px;background:#ecf7f1;border-radius:8px}footer{padding:6px 20px 24px;color:var(--muted);font-size:14px}.contact{overflow-wrap:anywhere}
+</style></head>
+<body>
+<header><div><a href="/">PPU Bot</a><h1>سياسة الخصوصية</h1><p>Privacy Policy · مشروع جامعي تجريبي مستقل</p></div></header>
+<main>
+<nav aria-label="التنقل"><a href="/">واجهة البوت</a><a href="data-deletion.html">تعليمات حذف البيانات</a><a href="#english" lang="en">English</a></nav>
+<article class="paper">
+<p class="muted">تاريخ التحديث: 26 ديسمبر 2026</p>
+<p class="note">PPU Bot مشروع طلابي تجريبي مستقل يجيب عن أسئلة عامة عن جامعة بوليتكنك فلسطين باستخدام معلومات عامة. ليس خدمة رسمية للجامعة ولا يتصل بسجلات الطلبة أو حساباتهم الجامعية.</p>
+<h2>1. البيانات التي يعالجها البوت</h2>
+<p>عند إرسال سؤال على واتساب، قد تصل إلى الخادم بيانات الحدث من مزوّد واتساب، ومنها رقم المرسل، معرّف الرسالة، نوعها ونصها، وبيانات التوجيه اللازمة للرد. عند استخدام واجهة الويب، يعالج الخادم نص السؤال الذي تدخله، وقد تتضمن طلبات الويب معلومات اتصال تقنية مثل عنوان IP.</p>
+<h2>2. الغرض من المعالجة</h2>
+<p>يُستخدم النص للبحث عن الإجابة الأقرب في الأسئلة الشائعة، ويُستخدم رقم المرسل لإرسال الرد عبر Meta WhatsApp Cloud API، أو عبر Twilio عند استخدام بيئته التجريبية. تُستخدم معرّفات الرسائل في ذاكرة تشغيل الخادم لتقليل تكرار الردود، وتُستخدم البيانات التقنية لتشغيل الخدمة والتحقق من الطلبات ومعالجة الأخطاء.</p>
+<h2>3. التخزين والاحتفاظ</h2>
+<p>في النسخة الأصلية للمشروع، تحتوي قاعدة SQLite وفهرس Whoosh على بيانات الأسئلة الشائعة العامة فقط؛ لا يكتب البوت نص المحادثات أو أرقام المرسلين في قاعدة البيانات. يحتفظ الخادم مؤقتًا بمعرّفات الرسائل المعالجة ووقت معالجتها في ذاكرة التشغيل، وتُزال عند إعادة تشغيل العملية، أو عند تنظيف الذاكرة أثناء معالجة طلبات لاحقة (بعد نحو 24 ساعة أو عند تجاوز حد الذاكرة المحدد في الكود). واجهة الويب تعرض المحادثة داخل الصفحة ولا تستخدم التخزين المحلي لحفظها.</p>
+<p>قد تحتفظ Meta/WhatsApp أو Twilio عند استخدامه أو Render بسجلات تشغيل واتصال أو بيانات رسائل وفق إعداداتها وسياساتها. لا يحدد كود المشروع فترات احتفاظ تلك الخدمات ولا يستطيع حذف جميع سجلاتها تلقائيًا.</p>
+<h2>4. الخدمات الخارجية</h2>
+<ul><li><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp / Meta</a>: استقبال وإرسال الرسائل عبر واتساب.</li><li><a href="https://render.com/privacy">Render</a>: استضافة الخادم وتشغيله.</li><li><a href="https://www.twilio.com/en-us/legal/privacy">Twilio</a>: مزوّد بديل عند استخدام Sandbox الخاص به.</li></ul>
+<p>الغرض من البوت هو الإجابة عن الأسئلة، ولا يتضمن كود النسخة الأصلية من المشروع تتبعًا إعلانيًا أو وظيفة لبيع بيانات المستخدمين. قد تؤدي الروابط الرسمية التي تظهر في الإجابات إلى مواقع خارجية تخضع لسياسات مستقلة.</p>
+<h2>5. الاستخدام الآمن وحقوق المستخدم</h2>
+<p>لا ترسل كلمة مرور أو رقم هوية أو سجلًا أكاديميًا خاصًا أو معلومات صحية أو مالية. لا يحتاج البوت إلى تسجيل دخول جامعي. يمكنك إيقاف استخدامه في أي وقت وطلب الاستفسار عن المعالجة أو حذف ما قد يكون محفوظًا تحت سيطرة مشغّل المشروع.</p>
+<h2>6. التواصل وحذف البيانات</h2>
+<p class="contact">للتواصل مع مشغّل المشروع بخصوص الخصوصية أو طلب حذف البيانات: <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a>.</p>
+<p>راجع <a href="data-deletion.html">تعليمات حذف البيانات</a> لمعرفة خطوات الطلب. تقتصر إجراءات الحذف على البيانات التي يستطيع المشغّل الوصول إليها والتحكم بها.</p>
+</article>
+<article class="paper" id="english" lang="en" dir="ltr">
+<h2>Privacy Policy</h2><p class="muted">Updated: 26 December 2026</p>
+<p class="note">PPU Bot is an independent student demonstration for general information about Palestine Polytechnic University. It is not an official university service and does not access student records or university accounts.</p>
+<h2>Data processed and purpose</h2>
+<p>When you send a WhatsApp message, the messaging provider may deliver the sender number, message identifier, message type, message text and routing information to our server. The bot uses the question to find a public FAQ answer and the sender number to return the reply through Meta WhatsApp Cloud API, or Twilio if that test integration is used. The web demo sends the question text to the server. Technical connection information, such as IP addresses, may also be processed when serving requests. Message identifiers are used to reduce duplicate replies.</p>
+<h2>Storage and retention</h2>
+<p>The original implementation stores only public FAQ material in SQLite and the Whoosh index, not user messages or sender phone numbers. Processed message identifiers and processing times are kept in volatile server memory and removed on process restart or subsequent cleanup (after roughly 24 hours or when the code's size limit is exceeded). The web demo displays chat in the current page and does not save it to browser local storage.</p>
+<p>Meta/WhatsApp, Twilio when used, and Render may retain messages, connection information or operational logs according to their own settings and policies. Their exact retention periods are not controlled by this application. The original code does not include advertising tracking or a data-selling feature.</p>
+<h2>Third-party services</h2>
+<p><a href="https://www.whatsapp.com/legal/privacy-policy">WhatsApp/Meta</a> handles messaging; <a href="https://render.com/privacy">Render</a> hosts the server; <a href="https://www.twilio.com/en-us/legal/privacy">Twilio</a> is an optional testing integration. Other links in FAQ answers have their own policies.</p>
+<h2>Choices and contact</h2>
+<p>Do not submit passwords, IDs, private academic records or sensitive information. You may stop using the bot at any time. For privacy inquiries or deletion requests, contact the project operator at <a href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a>. See the <a href="data-deletion.html#english">Data Deletion Instructions</a>. Deletion is limited to data under the operator's control.</p>
+</article></main>
+<footer>PPU Bot · مشروع طلابي مستقل / Independent academic demonstration</footer>
+</body></html>
